@@ -35,11 +35,11 @@
 
 **調整前｜建立購點時間索引前**
 
-![DBeaver 顯示工單 03 調整前的執行計畫](./images/ticket-03-before.png)
+![DBeaver 顯示工單 03 調整前的執行計畫](./images/ticket-03-before.jpg)
 
 **調整後｜建立購點時間索引後**
 
-![DBeaver 顯示工單 03 調整後的執行計畫](./images/ticket-03-after.png)
+![DBeaver 顯示工單 03 調整後的執行計畫](./images/ticket-03-after.jpg)
 
 ## 工單 06｜日期查詢改寫
 
